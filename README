@@ -1,0 +1,155 @@
+# ETL TechMarket S.A.
+
+## Descripción
+
+Este proyecto implementa un proceso completo de ETL (Extracción, Transformación y Carga) utilizando Python. Integra datos provenientes de una base de datos MySQL y un archivo Excel, y construye un dashboard interactivo para el análisis de ventas.
+
+El objetivo es transformar datos crudos en información útil para la toma de decisiones.
+
+---
+
+## Objetivo
+
+Analizar la información de ventas de TechMarket S.A. para identificar:
+
+* Productos más vendidos por categoría
+* Variación de ventas mes a mes
+* Ciudades con mayores ingresos
+* Ticket promedio por cliente
+
+---
+
+## Estructura del Proyecto
+
+```id="9zx0zc"
+etl-techmarket/
+│
+├── data/
+│   ├── raw/
+│   │   └── productos_sucios.xlsx
+│   └── processed/
+│       └── ventas_limpias.csv
+│
+├── src/
+│   ├── extract.py
+│   ├── transform.py
+│   ├── load.py
+│   └── dashboard.py
+│
+├── requirements.txt
+├── README.md
+└── .gitignore
+```
+
+---
+
+## Tecnologías utilizadas
+
+* Python
+* Pandas
+* MySQL
+* OpenPyXL
+* Dash (Plotly)
+
+---
+
+## Proceso ETL
+
+### 1. Extracción
+
+* Datos de ventas desde MySQL
+* Datos de productos desde archivo Excel
+
+### 2. Transformación
+
+* Limpieza de datos (nulos, duplicados, formatos)
+* Estandarización de texto (clientes, ciudades, categorías)
+* Corrección de valores inconsistentes
+* Conversión de tipos de datos
+* Unión de datasets mediante `producto_id`
+
+### 3. Carga
+
+* Generación de dataset final en formato CSV
+
+---
+
+## Dashboard
+
+El proyecto incluye un dashboard interactivo desarrollado con Dash que permite:
+
+* Visualizar ingresos por categoría
+* Analizar ventas mensuales
+* Identificar ciudades con mayor facturación
+* Explorar tendencias y estacionalidad
+
+Para ejecutarlo:
+
+```id="y4v1px"
+python src/dashboard.py
+```
+
+Luego abrir en el navegador:
+
+```id="k7v3n2"
+http://127.0.0.1:8050/
+```
+
+---
+
+## Ejecución del proyecto
+
+1. Clonar el repositorio:
+
+```id="2nv5rc"
+git clone <URL_DEL_REPOSITORIO>
+cd etl-techmarket
+```
+
+2. Instalar dependencias:
+
+```id="7n4d0b"
+pip install -r requirements.txt
+```
+
+3. Ejecutar el proceso ETL:
+
+```id="q2f9d1"
+python src/load.py
+```
+
+4. Ejecutar el dashboard:
+
+```id="u8k2zm"
+python src/dashboard.py
+```
+
+---
+
+## Salida
+
+El proceso genera un archivo:
+
+```id="l0d3pw"
+data/processed/ventas_limpias.csv
+```
+
+Este archivo contiene los datos limpios y las siguientes variables derivadas:
+
+* mes
+* anio
+* ingreso_total
+
+---
+
+## Notas
+
+* Es necesario contar con una base de datos MySQL configurada localmente
+* Ajustar credenciales en `extract.py` según el entorno
+* El archivo Excel debe ubicarse en `data/raw/`
+
+---
+
+## Autor
+
+Kevin Daniel Arango Algarra
