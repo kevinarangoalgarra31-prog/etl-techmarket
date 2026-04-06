@@ -1,0 +1,21 @@
+id_venta,fecha,cliente,producto_id,cantidad,valor_total,ciudad,nombre_producto,categoria,precio_unitario,mes,anio,ingreso_total
+1,2024-01-15,Juan Perez,1,1,1499.99,Bogotá,Televisor 50,Electrodomésticos,1499.99,January,2024,1499.99
+4,2024-02-17,Maria Gomez,4,1,600.0,Medellín,Celular A10,Tecnología,600.0,February,2024,600.0
+5,2024-03-02,Pedro Ruiz,5,1,3200.0,Cali,Laptop Pro 15,Tecnología,3200.0,March,2024,3200.0
+7,2024-04-10,Luis Soto,7,1,120.0,Bogotá,Audifonos X2,Audio,120.0,April,2024,120.0
+8,2024-04-10,Luis Soto,8,1,119.99,Bogotá,Audifonos X2,Audio,119.99,April,2024,119.99
+9,2024-05-01,Andrea Rios,9,2,90.0,Barranquilla,Mouse Gamer,Tecnología,45.0,May,2024,180.0
+13,2024-07-05,Diana Lopez,13,1,300.0,Bogotá,Parlante Boom,Audio,300.0,July,2024,300.0
+14,2024-07-06,Diana Lopez,14,1,299.99,Bogotá,Parlante Boom!,Audio,299.99,July,2024,299.99
+15,2024-08-10,Felipe Nieto,15,1,800.0,Medellín,Camara Xt100,Fotografía,800.0,August,2024,800.0
+17,2024-09-03,Camila Torres,17,1,1100.0,Cali,Monitor 27,Tecnología,1100.0,September,2024,1100.0
+19,2024-10-19,Jorge Silva,19,2,1400.0,Barranquilla,Tablet Mini,Tecnología,700.0,October,2024,2800.0
+21,2024-11-02,Ana Vélez,21,1,250.0,Bogotá,Smartwatch Z,Wearables,250.0,November,2024,250.0
+22,2024-11-03,Ana Velez,22,1,249.99,Bogotá,Smartwatch Z,Wearables,249.99,November,2024,249.99
+23,2024-12-18,Sandra Pico,23,1,1500.0,Medellín,Drone Air,Drones,1500.0,December,2024,1500.0
+24,2024-12-18,Sandra P,24,1,1400.0,Medellín,Drone Air,Drones,1400.0,December,2024,1400.0
+25,2024-12-28,Diego Cárdenas,25,1,2000.0,Cali,Consola X,Videojuegos,2000.0,December,2024,2000.0
+26,2024-12-28,Diego C,26,1,1999.9,Cali,Consola-X,Videojuegos,1999.9,December,2024,1999.9
+27,2024-12-30,Laura Mora,27,1,350.0,Bogotá,Router Ax3000,Redes,350.0,December,2024,350.0
+28,2024-12-30,Laura M,28,1,349.99,Bogotá,Router 3000Ax,Redes,349.99,December,2024,349.99
+29,2024-12-31,Kevin Arango,29,1,500.0,Medellín,Impresora H100,Oficina,500.0,December,2024,500.0
